@@ -1,18 +1,17 @@
 """Страница «Приватность»: следы работы и безвозвратное удаление."""
 from __future__ import annotations
 
-from PySide6.QtCore import Qt, QThread, Signal
+from PySide6.QtCore import QThread, Signal
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QCheckBox, QMessageBox, QComboBox,
 )
 
 from core import privacy as privacy_core
 from core.context import AppContext
-from core.util import is_admin
 
 from .. import theme
 from ..widgets import (
-    Card, Badge, page_header, scroll_page, primary_button, ghost_button, dim_label,
+    Card, Badge, page_header, scroll_page, primary_button, dim_label,
 )
 
 

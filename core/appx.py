@@ -8,7 +8,7 @@ Windows приносит с собой десятки приложений, ко
 """
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
 from .util import is_admin, log, ps_json, run_ps
 

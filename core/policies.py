@@ -17,7 +17,6 @@
 """
 from __future__ import annotations
 
-import winreg
 
 from .optimizer import HKCU, HKLM, Tweak, _reg_tweak, reg_delete, reg_read, reg_write
 from .util import log, run

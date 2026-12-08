@@ -22,7 +22,7 @@ from core.util import log, run
 
 from .. import theme
 from ..widgets import (
-    Card, Badge, SectionTitle, page_header, dim_label,
+    Card, Badge, page_header, dim_label,
     primary_button, ghost_button, clear_layout,
 )
 

@@ -7,7 +7,7 @@
 from __future__ import annotations
 
 import time
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import Callable
 
 import psutil
@@ -270,7 +270,7 @@ def _check_gpu_driver(ctx: AppContext) -> Check:
     if months > 12:
         return Check("gpu_driver", "Драйвер видеокарты", WARN,
                      f"версия {ctx.machine.gpu.driver}, от {when}",
-                     f"Драйверу больше года. Новые версии часто дают 5-15% кадров "
+                     "Драйверу больше года. Новые версии часто дают 5-15% кадров "
                      "в свежих играх и чинят вылеты.", weight=2)
     if months > 6:
         return Check("gpu_driver", "Драйвер видеокарты", WARN,

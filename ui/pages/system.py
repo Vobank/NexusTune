@@ -1,7 +1,7 @@
 """Страница оптимизации Windows: твики с описанием, риском и откатом."""
 from __future__ import annotations
 
-from PySide6.QtCore import QThread, Signal, Qt
+from PySide6.QtCore import QThread, Signal
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QMessageBox, QProgressBar,
 )
@@ -12,8 +12,8 @@ from core.util import is_admin
 
 from .. import theme
 from ..widgets import (
-    Card, Badge, SectionTitle, ToggleRow, page_header, scroll_page,
-    primary_button, ghost_button, dim_label,
+    Card, Badge, ToggleRow, page_header, scroll_page,
+    primary_button, ghost_button,
 )
 
 

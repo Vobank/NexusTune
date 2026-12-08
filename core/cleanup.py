@@ -12,7 +12,7 @@ import winreg
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from .util import APP_DIR, is_admin, log, ps_json, run, run_ps
+from .util import APP_DIR, is_admin, log, ps_json, run_ps
 
 STATE_FILE = APP_DIR / "cleanup_state.json"
 

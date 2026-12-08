@@ -4,7 +4,7 @@ from __future__ import annotations
 from PySide6.QtCore import Qt, QThread, Signal
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QGridLayout, QLabel, QDialog,
-    QDialogButtonBox, QCheckBox, QTextEdit, QMessageBox, QFrame, QComboBox,
+    QDialogButtonBox, QCheckBox, QTextEdit, QFrame, QComboBox,
 )
 
 from core import autopilot, boost, optimizer
@@ -12,7 +12,7 @@ from core import advisor as advisor_core
 from core import telemetry as telemetry_core
 from core.context import AppContext
 from core.tuner import system_score
-from core.util import human_bytes, is_admin, log
+from core.util import is_admin, log
 
 from .. import theme
 from ..widgets import (

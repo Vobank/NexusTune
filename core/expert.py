@@ -24,7 +24,7 @@ import winreg
 from .optimizer import (
     HKCU, HKLM, Tweak, _reg_tweak, reg_delete, reg_read, reg_write,
 )
-from .util import log, run, run_ps
+from .util import log, run
 
 # Короткий кэш вывода внешних команд.
 #

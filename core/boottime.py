@@ -20,7 +20,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from .util import is_admin, log, ps_json, run, run_ps
+from .util import is_admin, log, ps_json, run
 
 LOG_NAME = "Microsoft-Windows-Diagnostics-Performance/Operational"
 

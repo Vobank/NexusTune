@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from PySide6.QtCore import Qt, QThread, Signal
 from PySide6.QtWidgets import (
-    QWidget, QVBoxLayout, QHBoxLayout, QLabel, QCheckBox, QProgressBar, QFrame,
+    QWidget, QVBoxLayout, QHBoxLayout, QLabel, QCheckBox, QProgressBar,
 )
 
 from core import appx as appx_core

@@ -10,12 +10,11 @@ from __future__ import annotations
 import re
 import shutil
 import threading
-import time
 from dataclasses import dataclass, field
 from pathlib import Path
 
 from .hwinfo import Machine
-from .util import is_admin, log, run, run_ps
+from .util import is_admin, log, run
 
 # ---------------------------------------------------------------- возможности видеокарты
 

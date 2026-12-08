@@ -7,7 +7,7 @@
 """
 from __future__ import annotations
 
-from PySide6.QtCore import Qt, QThread, Signal
+from PySide6.QtCore import QThread, Signal
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QComboBox, QMessageBox,
 )
@@ -18,7 +18,7 @@ from core.context import AppContext
 from .. import theme
 from ..widgets import (
     Card, Badge, Collapsible, page_header, scroll_page, primary_button,
-    ghost_button, dim_label, clear_layout,
+    dim_label, clear_layout,
 )
 
 _TONE = {"accent": theme.ACCENT, "ok": theme.OK, "warn": theme.WARN}

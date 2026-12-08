@@ -10,9 +10,9 @@ import re
 import statistics
 import subprocess
 import threading
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
-from .util import CREATE_NO_WINDOW, log, ps_json, run, run_ps
+from .util import CREATE_NO_WINDOW, log, ps_json, run
 
 
 @dataclass
