@@ -10,11 +10,11 @@
 from __future__ import annotations
 
 import shutil
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
 import psutil
 
-from .util import human_bytes, is_admin
+from .util import is_admin
 
 # Важность совета: чем больше, тем выше в списке
 CRITICAL = 3

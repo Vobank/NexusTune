@@ -5,7 +5,7 @@ import json
 import os
 import re
 import winreg
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 
 from .util import log

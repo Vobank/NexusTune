@@ -3,8 +3,7 @@ from __future__ import annotations
 
 from PySide6.QtCore import Qt, QThread, Signal, QTimer
 from PySide6.QtWidgets import (
-    QWidget, QVBoxLayout, QHBoxLayout, QLabel, QSlider, QMessageBox,
-    QGridLayout, QButtonGroup, QPushButton, QComboBox, QSpinBox, QProgressBar,
+    QWidget, QVBoxLayout, QHBoxLayout, QLabel, QSlider, QGridLayout, QButtonGroup, QPushButton, QComboBox, QSpinBox, QProgressBar,
 )
 
 from core import overclock

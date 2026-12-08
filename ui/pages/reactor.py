@@ -10,7 +10,7 @@ from __future__ import annotations
 from PySide6.QtCore import Qt, QThread, Signal, QTimer
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QMessageBox, QCheckBox,
-    QSpinBox, QComboBox,
+    QSpinBox,
 )
 
 from core import blackbox as bb_core
@@ -21,7 +21,7 @@ from core.reactor import Reactor
 from core.util import is_admin, log
 
 from .. import theme
-from ..widgets import Card, Badge, page_header, scroll_page, ghost_button, dim_label
+from ..widgets import Card, page_header, scroll_page, ghost_button, dim_label
 from ..reactorwidgets import (
     ReactorGauge, PulseBar, HazardToggle, WarningStrip, CoreHeatmap, HAZARD, LIVE,
 )
@@ -139,8 +139,10 @@ class ReactorPage(QWidget):
                 + ". Прерывания разведи кнопкой ниже — это требует перезагрузки, "
                 "поэтому одним кликом не делаю.")
         else:
-            self.reactor.stop(); self.reactor_toggle.set_on(False)
-            self.blackbox.stop(); self.bb_toggle.set_on(False)
+            self.reactor.stop()
+            self.reactor_toggle.set_on(False)
+            self.blackbox.stop()
+            self.bb_toggle.set_on(False)
             self.battle_status.setText("Выключено. Реактор и чёрный ящик спят.")
 
     # ------------------------------------------------------------ реактор
@@ -285,7 +287,8 @@ class ReactorPage(QWidget):
 
         self.irq_devices = QVBoxLayout()
         self.irq_devices.setSpacing(6)
-        holder = QWidget(); holder.setLayout(self.irq_devices)
+        holder = QWidget()
+        holder.setLayout(self.irq_devices)
         card.add(holder)
 
         buttons = QHBoxLayout()

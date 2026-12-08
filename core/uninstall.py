@@ -15,7 +15,7 @@ import winreg
 from dataclasses import dataclass
 from datetime import datetime
 
-from .util import human_bytes, is_admin, log, run
+from .util import human_bytes, log, run
 
 HKLM = winreg.HKEY_LOCAL_MACHINE
 HKCU = winreg.HKEY_CURRENT_USER

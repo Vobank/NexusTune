@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  checks:
+    # core/ uses winreg and ctypes Windows APIs, so the import smoke test needs Windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lint (ruff)
+        run: |
+          pip install ruff
+          ruff check .
+      - name: Byte-compile all sources
+        run: python -m compileall -q .
+      - name: Smoke tests (core/ only, no GUI, no admin rights)
+        run: |
+          pip install pytest psutil
+          python -m pytest tests -q

@@ -10,7 +10,7 @@ from dataclasses import dataclass, field, asdict
 
 import psutil
 
-from .util import APP_DIR, ps_json, run, run_ps, log
+from .util import APP_DIR, ps_json, run, log
 
 # ---------------------------------------------------------------- статические данные
 

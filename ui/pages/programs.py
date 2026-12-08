@@ -19,7 +19,7 @@ from core.util import is_admin
 
 from .. import theme
 from ..widgets import (
-    Card, Badge, page_header, scroll_page, primary_button, ghost_button, dim_label,
+    Card, Badge, page_header, scroll_page, ghost_button, dim_label,
 )
 
 

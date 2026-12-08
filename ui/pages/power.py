@@ -15,7 +15,7 @@ from core.context import AppContext
 from .. import theme
 from ..widgets import (
     Card, Badge, KeyValue, SectionTitle, Sparkline, page_header, scroll_page,
-    primary_button, ghost_button, dim_label,
+    ghost_button, dim_label,
 )
 
 

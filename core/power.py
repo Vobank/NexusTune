@@ -11,8 +11,7 @@ from __future__ import annotations
 import json
 import re
 import time
-from dataclasses import dataclass, field, asdict
-from pathlib import Path
+from dataclasses import dataclass, field
 
 from .hwinfo import Machine
 from .util import APP_DIR, log

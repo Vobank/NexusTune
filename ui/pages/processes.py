@@ -17,8 +17,8 @@ from core.util import is_admin
 
 from .. import theme
 from ..widgets import (
-    Card, Badge, KeyValue, SectionTitle, page_header, scroll_page,
-    primary_button, ghost_button, dim_label, clear_layout,
+    Card, Badge, page_header, scroll_page,
+    primary_button, ghost_button, clear_layout,
 )
 
 

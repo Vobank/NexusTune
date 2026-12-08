@@ -1,7 +1,7 @@
 """Страница диагностики: что не так с компьютером и тест производительности."""
 from __future__ import annotations
 
-from PySide6.QtCore import Qt, QThread, Signal
+from PySide6.QtCore import QThread, Signal
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QGridLayout, QLabel, QProgressBar,
     QFrame, QLineEdit, QComboBox,
@@ -13,8 +13,8 @@ from core.context import AppContext
 
 from .. import theme
 from ..widgets import (
-    Card, Badge, KeyValue, SectionTitle, page_header, scroll_page,
-    primary_button, ghost_button, dim_label, clear_layout,
+    Card, KeyValue, SectionTitle, page_header, scroll_page,
+    primary_button, ghost_button, clear_layout,
 )
 
 _STATUS_COLOR = {

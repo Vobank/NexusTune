@@ -6,14 +6,12 @@
 """
 from __future__ import annotations
 
-import time
 
 from PySide6.QtCore import Qt, QRectF, QTimer, Signal, QPointF
 from PySide6.QtGui import (
     QColor, QPainter, QPen, QFont, QRadialGradient, QLinearGradient,
-    QConicalGradient,
 )
-from PySide6.QtWidgets import QWidget, QVBoxLayout, QHBoxLayout, QLabel, QSizePolicy
+from PySide6.QtWidgets import QWidget, QLabel, QSizePolicy
 
 from . import theme
 
@@ -81,9 +79,11 @@ class ReactorGauge(QWidget):
         if self.value >= self.danger_at and not self._blink:
             glow_alpha = 10
         grad = QRadialGradient(centre, side / 1.6)
-        c = QColor(colour); c.setAlpha(glow_alpha)
+        c = QColor(colour)
+        c.setAlpha(glow_alpha)
         grad.setColorAt(0, c)
-        c2 = QColor(colour); c2.setAlpha(0)
+        c2 = QColor(colour)
+        c2.setAlpha(0)
         grad.setColorAt(1, c2)
         p.setBrush(grad)
         p.setPen(Qt.NoPen)
@@ -143,8 +143,12 @@ class PulseBar(QWidget):
         colour = QColor(HAZARD if peak > 0.6 else theme.ACCENT)
 
         fill = QLinearGradient(0, 0, 0, h)
-        c = QColor(colour); c.setAlpha(70); fill.setColorAt(0, c)
-        c2 = QColor(colour); c2.setAlpha(0); fill.setColorAt(1, c2)
+        c = QColor(colour)
+        c.setAlpha(70)
+        fill.setColorAt(0, c)
+        c2 = QColor(colour)
+        c2.setAlpha(0)
+        fill.setColorAt(1, c2)
         poly = list(path) + [QPointF(w, h), QPointF(0, h)]
         p.setBrush(fill)
         p.setPen(Qt.NoPen)

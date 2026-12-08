@@ -8,7 +8,7 @@
 """
 from __future__ import annotations
 
-from PySide6.QtCore import Qt, QThread, Signal, QRectF, QTimer, QPointF
+from PySide6.QtCore import Qt, QThread, Signal, QRectF, QTimer
 from PySide6.QtGui import QPainter, QColor, QPen, QFont, QConicalGradient
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QApplication, QMessageBox,

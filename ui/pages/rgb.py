@@ -4,8 +4,7 @@ from __future__ import annotations
 from PySide6.QtCore import Qt, QThread, Signal
 from PySide6.QtGui import QColor
 from PySide6.QtWidgets import (
-    QWidget, QVBoxLayout, QHBoxLayout, QLabel, QPushButton, QComboBox,
-    QSlider, QColorDialog, QCheckBox, QGridLayout, QButtonGroup,
+    QWidget, QVBoxLayout, QHBoxLayout, QLabel, QPushButton, QSlider, QColorDialog, QCheckBox, QGridLayout, QButtonGroup,
 )
 
 from core import rgb as rgblib
@@ -14,7 +13,7 @@ from core.context import AppContext
 from .. import theme
 from ..widgets import (
     Card, Badge, SectionTitle, page_header, scroll_page,
-    primary_button, ghost_button, dim_label, glow, clear_layout,
+    primary_button, ghost_button, dim_label, clear_layout,
 )
 
 # Готовые цвета для быстрого выбора

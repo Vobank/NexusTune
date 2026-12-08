@@ -28,7 +28,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from .util import is_admin, log, run, run_streaming
+from .util import is_admin, log, run_streaming
 
 CBS_LOG = Path(os.environ.get("WINDIR", r"C:\Windows")) / "Logs" / "CBS" / "CBS.log"
 
@@ -255,11 +255,10 @@ def chkdsk_scan(drive: str = "C", on_progress=None) -> CheckResult:
 
     log(f"CHKDSK {drive}: запуск в режиме только чтения")
     # без /F и /R — том не блокируется и перезагрузка не нужна
-    code, output = run_streaming([f"chkdsk", f"{drive}:"], on_line=handle,
+    code, output = run_streaming(["chkdsk", f"{drive}:"], on_line=handle,
                                  timeout=3600, encoding="cp866")
     result.raw_tail = "\n".join(
         [ln for ln in output.splitlines() if ln and "%" not in ln][-8:])
-    lowered = output.lower()
 
     result.ok = code in (0, 1, 2, 3)
     # Код 0 — ошибок нет; остальные означают найденные проблемы

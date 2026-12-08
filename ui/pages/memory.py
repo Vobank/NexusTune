@@ -5,7 +5,7 @@ import psutil
 from PySide6.QtCore import Qt, QThread, Signal
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QSpinBox, QComboBox,
-    QGridLayout, QMessageBox, QTableWidget, QTableWidgetItem, QHeaderView,
+    QGridLayout, QTableWidget, QTableWidgetItem, QHeaderView,
 )
 
 from core import memory as mem

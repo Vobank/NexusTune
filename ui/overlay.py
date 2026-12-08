@@ -12,8 +12,8 @@ from __future__ import annotations
 
 from collections import deque
 
-from PySide6.QtCore import Qt, QPoint, QThread, Signal, QRectF, QPointF
-from PySide6.QtGui import QMouseEvent, QColor, QPainter, QPen, QFont, QLinearGradient
+from PySide6.QtCore import Qt, QPoint, QThread, Signal, QPointF
+from PySide6.QtGui import QMouseEvent, QColor, QPainter, QPen
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QPushButton, QGridLayout,
 )

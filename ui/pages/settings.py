@@ -8,8 +8,7 @@ from __future__ import annotations
 from PySide6.QtCore import Qt, Signal
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QComboBox, QCheckBox, QSpinBox,
-    QDoubleSpinBox, QLineEdit, QMessageBox, QFileDialog, QGridLayout, QApplication,
-    QPushButton,
+    QDoubleSpinBox, QLineEdit, QMessageBox, QFileDialog, QGridLayout, QPushButton,
 )
 
 from core import profiles as profiles_core
@@ -19,7 +18,7 @@ from core.context import AppContext
 
 from .. import theme
 from ..widgets import (
-    Card, Badge, Collapsible, page_header, scroll_page, primary_button,
+    Card, page_header, scroll_page, primary_button,
     ghost_button, dim_label,
 )
 
@@ -233,7 +232,7 @@ class SettingsPage(QWidget):
     # ------------------------------------------------------------ горячие клавиши
 
     def _hotkeys_card(self) -> Card:
-        from ..hotkeys import DEFAULT_HOTKEYS, parse_combo
+        from ..hotkeys import DEFAULT_HOTKEYS
 
         card = Card("Горячие клавиши",
                     "Эти комбинации работают всегда — даже когда окно свёрнуто "

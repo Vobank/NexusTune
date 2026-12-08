@@ -18,9 +18,9 @@
 from __future__ import annotations
 
 import winreg
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
-from .optimizer import HKCU, HKLM, Tweak, _reg_tweak, reg_delete, reg_read, reg_write
+from .optimizer import HKCU, Tweak, _reg_tweak, reg_write
 from .util import log, run
 
 HKCR = winreg.HKEY_CLASSES_ROOT

@@ -7,7 +7,7 @@
 """
 from __future__ import annotations
 
-from PySide6.QtCore import Qt, QThread, Signal
+from PySide6.QtCore import QThread, Signal
 from PySide6.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel, QMessageBox, QProgressBar,
     QLineEdit, QComboBox, QCheckBox,
@@ -20,7 +20,7 @@ from core.util import is_admin
 
 from .. import theme
 from ..widgets import (
-    Card, Badge, Collapsible, ToggleRow, page_header, scroll_page,
+    Card, Collapsible, ToggleRow, page_header, scroll_page,
     primary_button, ghost_button, dim_label,
 )
 

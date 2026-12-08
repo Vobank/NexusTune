@@ -36,7 +36,6 @@ import threading
 import time
 from collections import deque
 from dataclasses import dataclass, field
-from pathlib import Path
 
 from .util import APP_DIR, log, ps_json
 

@@ -18,7 +18,7 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
-from .util import is_admin, log, run, run_ps
+from .util import is_admin, log, run
 
 TASK_NAME = "KremenMaintenance"
 

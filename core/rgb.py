@@ -15,7 +15,7 @@ import threading
 import time
 from dataclasses import dataclass, field
 
-from .util import log, run_ps
+from .util import log
 
 MAGIC = b"ORGB"
 DEFAULT_HOST = "127.0.0.1"
@@ -210,10 +210,13 @@ class OpenRGBClient:
                 r.i32()                           # идентификатор режима
             r.i32()                               # значение
             r.u32()                               # флаги
-            r.u32(); r.u32()                      # мин/макс скорость
+            r.u32()
+            r.u32()  # мин/макс скорость
             if self.protocol >= 3:
-                r.u32(); r.u32()                  # мин/макс яркость
-            r.u32(); r.u32()                      # мин/макс число цветов
+                r.u32()
+                r.u32()  # мин/макс яркость
+            r.u32()
+            r.u32()  # мин/макс число цветов
             r.u32()                               # скорость
             if self.protocol >= 3:
                 r.u32()                           # яркость
@@ -226,7 +229,9 @@ class OpenRGBClient:
         for _ in range(num_zones):
             r.string()                            # имя зоны
             r.i32()                               # тип зоны
-            r.u32(); r.u32(); r.u32()             # мин/макс/текущее число светодиодов
+            r.u32()
+            r.u32()
+            r.u32()  # мин/макс/текущее число светодиодов
             matrix_len = r.u16()
             r.take(matrix_len)
             if self.protocol >= 4:
@@ -234,7 +239,8 @@ class OpenRGBClient:
                 for _s in range(segments):
                     r.string()
                     r.i32()
-                    r.u32(); r.u32()
+                    r.u32()
+                    r.u32()
             if self.protocol >= 5:
                 r.u32()                           # флаги зоны
 
